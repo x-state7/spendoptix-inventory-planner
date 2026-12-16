@@ -1,0 +1,11 @@
+source_row,publisher,reason
+1,JioHotstar mobile OTT,Floor ₹218 exceeds the advertiser's under-₹100 cap.
+2,JioHotstar CTV,Floor ₹260 exceeds the advertiser's under-₹100 cap.
+3,facebook.com,Generic English web inventory; Hindi news fit and exact inventory product are not established.
+4,whatsapp.com,Claimed web display classification is not supported; identified Status and Channels advertising is an in-product placement rather than ordinary website display.
+5,Netflix CTV,India availability is not supported by the verification work; exclude from this India query.
+6,bhaskar.com,Supplied language is Marathi; audit identifies bhaskar.com as Hindi and Marathi as a separate Divya Marathi property. Keep out until the exact property and language are corrected.
+8,Zee News app,Punjabi is a separate property; Punjabi inventory in the main app is not established.
+9,ndtv.com,NDTV.com is the English news property; Hindi-specific inventory is not established for this query.
+12,Way2News app,Supplied language is Telugu; no Hindi is specified in this row.
+15,Roblox,Not a Hindi news property; supplied product is not ordinary news display inventory.

@@ -1,0 +1,13 @@
+dimension,segment,percentage,total_percentage,status,issue
+Gender,Male,62,100,Valid,No issue in total
+Gender,Female,38,100,Valid,No issue in total
+Age,18-24,18,100,Valid,No issue in total
+Age,25-34,26,100,Valid,No issue in total
+Age,35-44,24,100,Valid,No issue in total
+Age,45-54,14,100,Valid,No issue in total
+Age,55+,18,100,Valid,No issue in total
+Income,Premium,4,101,Flagged,Total exceeds 100
+Income,Upper-Middle,12,101,Flagged,Total exceeds 100
+Income,Middle,27,101,Flagged,Total exceeds 100
+Income,Lower-Middle,33,101,Flagged,Total exceeds 100
+Income,Value,25,101,Flagged,Total exceeds 100
